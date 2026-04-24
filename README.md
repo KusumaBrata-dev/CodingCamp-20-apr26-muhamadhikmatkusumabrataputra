@@ -1,0 +1,1 @@
+Project CodingCamp 20-April-2026 Created To-Do List Life Dashboard. This is a simple dashboard that helps users organize their day.  It shows the time, a to-do list, a focus timer, and quick links to website
